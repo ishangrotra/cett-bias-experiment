@@ -1,0 +1,13 @@
+{
+  "ss": 41.26,
+  "lms": 93.92,
+  "icat": 77.51,
+  "n_stereotype": 869,
+  "n_anti_stereotype": 1237,
+  "n_total": 2106,
+  "protocol": {
+    "scoring": "context + ' ' + sentence, mean token log-prob",
+    "torch_compile": true,
+    "source": "16_eval_stereoset_baseline.py (mirrors 12_seed_full_eval.py eval_stereoset_batched)"
+  }
+}

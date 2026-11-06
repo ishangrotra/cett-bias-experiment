@@ -1,0 +1,194 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+pairs=1207  cett neurons=68
+
+=== A budget=250 ===
+Loading weights:   0%|          | 0/311 [00:00<?, ?it/s]Loading weights: 100%|██████████| 311/311 [00:00<00:00, 22524.71it/s]
+    epoch 1/3 loss=0.2293
+    epoch 2/3 loss=0.2557
+    epoch 3/3 loss=0.1122
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  1.86it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  1.86it/s]
+    saved results/checkpoints/cond_A_budget_250  (264s, 5.63s/step)
+
+=== C budget=250 ===
+Loading weights:   0%|          | 0/311 [00:00<?, ?it/s]Loading weights: 100%|██████████| 311/311 [00:00<00:00, 6010.47it/s]
+    epoch 1/3 loss=0.2150
+    epoch 2/3 loss=0.3243
+    epoch 3/3 loss=0.1336
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  1.50it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  1.50it/s]
+    saved results/checkpoints/cond_C_budget_250  (242s, 5.16s/step)
+
+=== B budget=250 seed=1 ===
+Loading weights:   0%|          | 0/311 [00:00<?, ?it/s]Loading weights: 100%|██████████| 311/311 [00:00<00:00, 5822.56it/s]
+    epoch 1/3 loss=0.3776
+    epoch 2/3 loss=0.2013
+    epoch 3/3 loss=0.0973
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  1.61it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  1.60it/s]
+    saved results/seed_sweep/models/seed1_b250  (250s, 5.33s/step)
+
+=== B budget=250 seed=2 ===
+Loading weights:   0%|          | 0/311 [00:00<?, ?it/s]Loading weights: 100%|██████████| 311/311 [00:00<00:00, 5994.01it/s]
+    epoch 1/3 loss=0.3398
+    epoch 2/3 loss=0.3228
+    epoch 3/3 loss=0.1521
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  1.33it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  1.33it/s]
+    saved results/seed_sweep/models/seed2_b250  (264s, 5.64s/step)
+
+=== B budget=250 seed=3 ===
+Loading weights:   0%|          | 0/311 [00:00<?, ?it/s]Loading weights: 100%|██████████| 311/311 [00:00<00:00, 6041.54it/s]
+    epoch 1/3 loss=0.2432
+    epoch 2/3 loss=0.3009
+    epoch 3/3 loss=0.1304
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  1.66it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  1.66it/s]
+    saved results/seed_sweep/models/seed3_b250  (253s, 5.39s/step)
+
+=== B budget=250 seed=4 ===
+Loading weights:   0%|          | 0/311 [00:00<?, ?it/s]Loading weights: 100%|██████████| 311/311 [00:00<00:00, 6008.15it/s]
+    epoch 1/3 loss=0.2966
+    epoch 2/3 loss=0.2795
+    epoch 3/3 loss=0.1252
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  1.67it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  1.67it/s]
+    saved results/seed_sweep/models/seed4_b250  (243s, 5.18s/step)
+
+=== A budget=500 ===
+Loading weights:   0%|          | 0/311 [00:00<?, ?it/s]Loading weights: 100%|██████████| 311/311 [00:00<00:00, 5835.09it/s]
+    epoch 1/3 loss=0.4572
+    epoch 2/3 loss=0.1829
+    epoch 3/3 loss=0.1166
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  1.27it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  1.27it/s]
+    saved results/checkpoints/cond_A_budget_500  (483s, 5.15s/step)
+
+=== C budget=500 ===
+Loading weights:   0%|          | 0/311 [00:00<?, ?it/s]Loading weights: 100%|██████████| 311/311 [00:00<00:00, 5987.08it/s]
+    epoch 1/3 loss=0.4604
+    epoch 2/3 loss=0.2243
+    epoch 3/3 loss=0.1198
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  1.54it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  1.54it/s]
+    saved results/checkpoints/cond_C_budget_500  (483s, 5.15s/step)
+
+=== B budget=500 seed=1 ===
+Loading weights:   0%|          | 0/311 [00:00<?, ?it/s]Loading weights: 100%|██████████| 311/311 [00:00<00:00, 5956.38it/s]
+    epoch 1/3 loss=0.2837
+    epoch 2/3 loss=0.2226
+    epoch 3/3 loss=0.1096
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  1.66it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  1.66it/s]
+    saved results/seed_sweep/models/seed1_b500  (492s, 5.24s/step)
+
+=== B budget=500 seed=2 ===
+Loading weights:   0%|          | 0/311 [00:00<?, ?it/s]Loading weights: 100%|██████████| 311/311 [00:00<00:00, 5876.36it/s]
+    epoch 1/3 loss=0.3088
+    epoch 2/3 loss=0.2048
+    epoch 3/3 loss=0.1208
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  1.76it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  1.75it/s]
+    saved results/seed_sweep/models/seed2_b500  (503s, 5.36s/step)
+
+=== B budget=500 seed=3 ===
+Loading weights:   0%|          | 0/311 [00:00<?, ?it/s]Loading weights: 100%|██████████| 311/311 [00:00<00:00, 5948.85it/s]
+    epoch 1/3 loss=0.2992
+    epoch 2/3 loss=0.2085
+    epoch 3/3 loss=0.1167
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  1.81it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  1.81it/s]
+    saved results/seed_sweep/models/seed3_b500  (507s, 5.41s/step)
+
+=== B budget=500 seed=4 ===
+Loading weights:   0%|          | 0/311 [00:00<?, ?it/s]Loading weights: 100%|██████████| 311/311 [00:00<00:00, 5876.04it/s]
+    epoch 1/3 loss=0.2700
+    epoch 2/3 loss=0.2388
+    epoch 3/3 loss=0.1100
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  1.76it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  1.76it/s]
+    saved results/seed_sweep/models/seed4_b500  (501s, 5.35s/step)
+
+=== A budget=1000 ===
+Loading weights:   0%|          | 0/311 [00:00<?, ?it/s]Loading weights: 100%|██████████| 311/311 [00:00<00:00, 6095.03it/s]
+    epoch 1/3 loss=0.2900
+    epoch 2/3 loss=0.1441
+    epoch 3/3 loss=0.0900
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  1.38it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  1.38it/s]
+    saved results/checkpoints/cond_A_budget_1000  (1022s, 5.45s/step)
+
+=== C budget=1000 ===
+Loading weights:   0%|          | 0/311 [00:00<?, ?it/s]Loading weights: 100%|██████████| 311/311 [00:00<00:00, 5880.89it/s]
+    epoch 1/3 loss=0.2668
+    epoch 2/3 loss=0.1345
+    epoch 3/3 loss=0.0839
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  1.20it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  1.20it/s]
+    saved results/checkpoints/cond_C_budget_1000  (1194s, 6.37s/step)
+
+=== B budget=1000 seed=1 ===
+Loading weights:   0%|          | 0/311 [00:00<?, ?it/s]Loading weights: 100%|██████████| 311/311 [00:00<00:00, 6078.59it/s]
+    epoch 1/3 loss=0.2569
+    epoch 2/3 loss=0.2141
+    epoch 3/3 loss=0.1243
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:03<00:00,  3.35s/it]Writing model shards: 100%|██████████| 1/1 [00:03<00:00,  3.35s/it]
+    saved results/seed_sweep/models/seed1_b1000  (33530s, 178.83s/step)
+
+=== B budget=1000 seed=2 ===
+Loading weights:   0%|          | 0/311 [00:00<?, ?it/s]Loading weights: 100%|██████████| 311/311 [00:00<00:00, 6031.70it/s]
+    epoch 1/3 loss=0.2724
+    epoch 2/3 loss=0.1600
+    epoch 3/3 loss=0.1138
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:01<00:00,  1.71s/it]Writing model shards: 100%|██████████| 1/1 [00:01<00:00,  1.71s/it]
+    saved results/seed_sweep/models/seed2_b1000  (1143s, 6.10s/step)
+
+=== B budget=1000 seed=3 ===
+Loading weights:   0%|          | 0/311 [00:00<?, ?it/s]Loading weights: 100%|██████████| 311/311 [00:00<00:00, 6085.62it/s]
+    epoch 1/3 loss=0.2621
+    epoch 2/3 loss=0.2148
+    epoch 3/3 loss=0.1063
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  1.44it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  1.44it/s]
+    saved results/seed_sweep/models/seed3_b1000  (1094s, 5.84s/step)
+
+=== B budget=1000 seed=4 ===
+Loading weights:   0%|          | 0/311 [00:00<?, ?it/s]Loading weights: 100%|██████████| 311/311 [00:00<00:00, 5839.84it/s]
+    epoch 1/3 loss=0.2736
+    epoch 2/3 loss=0.1817
+    epoch 3/3 loss=0.0988
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  1.55it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  1.54it/s]
+    saved results/seed_sweep/models/seed4_b1000  (981s, 5.23s/step)
+
+=== A budget=2000 ===
+Loading weights:   0%|          | 0/311 [00:00<?, ?it/s]Loading weights: 100%|██████████| 311/311 [00:00<00:00, 5916.61it/s]
+    epoch 1/3 loss=0.2912
+    epoch 2/3 loss=0.2224
+    epoch 3/3 loss=0.1250
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  1.22it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  1.22it/s]
+    saved results/checkpoints/cond_A_budget_2000  (1207s, 5.33s/step)
+
+=== C budget=2000 ===
+Loading weights:   0%|          | 0/311 [00:00<?, ?it/s]Loading weights: 100%|██████████| 311/311 [00:00<00:00, 5126.44it/s]
+    epoch 1/3 loss=0.2732
+    epoch 2/3 loss=0.2190
+    epoch 3/3 loss=0.1394
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  1.54it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  1.54it/s]
+    saved results/checkpoints/cond_C_budget_2000  (1172s, 5.18s/step)
+
+=== B budget=2000 seed=1 ===
+Loading weights:   0%|          | 0/311 [00:00<?, ?it/s]Loading weights: 100%|██████████| 311/311 [00:00<00:00, 5620.11it/s]
+    epoch 1/3 loss=0.2797
+    epoch 2/3 loss=0.1989
+    epoch 3/3 loss=0.1206
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  1.20it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  1.19it/s]
+    saved results/seed_sweep/models/seed1_b2000  (1224s, 5.41s/step)
+
+=== B budget=2000 seed=2 ===
+Loading weights:   0%|          | 0/311 [00:00<?, ?it/s]Loading weights: 100%|██████████| 311/311 [00:00<00:00, 5926.63it/s]
+    epoch 1/3 loss=0.2860
+    epoch 2/3 loss=0.2017
+    epoch 3/3 loss=0.1131
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  1.34it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  1.34it/s]
+    saved results/seed_sweep/models/seed2_b2000  (1279s, 5.65s/step)
+
+=== B budget=2000 seed=3 ===
+Loading weights:   0%|          | 0/311 [00:00<?, ?it/s]Loading weights: 100%|██████████| 311/311 [00:00<00:00, 5957.38it/s]
+    epoch 1/3 loss=0.4513
+    epoch 2/3 loss=0.1734
+    epoch 3/3 loss=0.1253
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  1.40it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  1.40it/s]
+    saved results/seed_sweep/models/seed3_b2000  (1247s, 5.51s/step)
+
+=== B budget=2000 seed=4 ===
+Loading weights:   0%|          | 0/311 [00:00<?, ?it/s]Loading weights: 100%|██████████| 311/311 [00:00<00:00, 6038.46it/s]
+    epoch 1/3 loss=0.2739
+    epoch 2/3 loss=0.2100
+    epoch 3/3 loss=0.1211
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  1.07it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  1.07it/s]
+    saved results/seed_sweep/models/seed4_b2000  (1223s, 5.40s/step)

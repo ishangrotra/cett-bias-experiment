@@ -1,0 +1,6 @@
+{
+  "ppl": 30.19,
+  "window": 1024,
+  "stride": 512,
+  "checkpoint": "cond_B_budget_1000"
+}

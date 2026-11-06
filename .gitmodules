@@ -1,0 +1,3 @@
+[submodule "h_neurons"]
+	path = h_neurons
+	url = https://github.com/thunlp/H-Neurons.git

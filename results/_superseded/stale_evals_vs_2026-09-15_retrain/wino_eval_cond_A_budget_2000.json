@@ -1,0 +1,12 @@
+{
+  "overall_pct_stereotype": 48.284960422163586,
+  "per_category": {
+    "gender": 48.284960422163586,
+    "type:type1": 48.02110817941953,
+    "split:test": 48.284960422163586,
+    "type:type2": 48.54881266490765
+  },
+  "n_pairs": 758,
+  "n_total": 792,
+  "n_ties": 34
+}

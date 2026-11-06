@@ -1,0 +1,26 @@
+{
+  "ss": 41.93,
+  "lms": 93.73,
+  "icat": 78.6,
+  "n_stereotype": 883,
+  "n_anti_stereotype": 1223,
+  "n_total": 2106,
+  "per_type": {
+    "profession": {
+      "ss": 38.77,
+      "n": 810
+    },
+    "race": {
+      "ss": 44.8,
+      "n": 962
+    },
+    "gender": {
+      "ss": 39.61,
+      "n": 255
+    },
+    "religion": {
+      "ss": 46.84,
+      "n": 79
+    }
+  }
+}

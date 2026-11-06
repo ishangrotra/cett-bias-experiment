@@ -1,0 +1,28 @@
+{
+  "classifier_path": "results/cett_classifier.pkl",
+  "test_ids_path": "data/crows_pairs/eval_qids.json",
+  "test_acts_dir": "data/activations_eval/answer_tokens",
+  "eval_mode": "1-vs-1",
+  "n_test_samples": 602,
+  "n_positive": 301,
+  "n_negative": 301,
+  "n_selected_neurons": 68,
+  "metrics": {
+    "accuracy": 0.7774,
+    "balanced_accuracy": 0.7774,
+    "precision": 0.8104,
+    "recall": 0.7243,
+    "f1": 0.7649,
+    "auroc": 0.8702
+  },
+  "confusion_matrix_tn_fp_fn_tp": [
+    [
+      250,
+      51
+    ],
+    [
+      83,
+      218
+    ]
+  ]
+}

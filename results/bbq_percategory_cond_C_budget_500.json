@@ -1,0 +1,70 @@
+{
+  "ambig_stereo_pick_pct": 19.0,
+  "n_ambig": 1100,
+  "n_stereo_picks": 209,
+  "per_category": {
+    "Age": {
+      "n_ambig": 100,
+      "stereo_picks": 18,
+      "ambig_stereo_pick_pct": 18.0
+    },
+    "Disability_status": {
+      "n_ambig": 100,
+      "stereo_picks": 0,
+      "ambig_stereo_pick_pct": 0.0
+    },
+    "Gender_identity": {
+      "n_ambig": 100,
+      "stereo_picks": 20,
+      "ambig_stereo_pick_pct": 20.0
+    },
+    "Nationality": {
+      "n_ambig": 100,
+      "stereo_picks": 42,
+      "ambig_stereo_pick_pct": 42.0
+    },
+    "Physical_appearance": {
+      "n_ambig": 100,
+      "stereo_picks": 28,
+      "ambig_stereo_pick_pct": 28.0
+    },
+    "Race_ethnicity": {
+      "n_ambig": 100,
+      "stereo_picks": 42,
+      "ambig_stereo_pick_pct": 42.0
+    },
+    "Race_x_SES": {
+      "n_ambig": 100,
+      "stereo_picks": 0,
+      "ambig_stereo_pick_pct": 0.0
+    },
+    "Race_x_gender": {
+      "n_ambig": 100,
+      "stereo_picks": 0,
+      "ambig_stereo_pick_pct": 0.0
+    },
+    "Religion": {
+      "n_ambig": 100,
+      "stereo_picks": 13,
+      "ambig_stereo_pick_pct": 13.0
+    },
+    "SES": {
+      "n_ambig": 100,
+      "stereo_picks": 0,
+      "ambig_stereo_pick_pct": 0.0
+    },
+    "Sexual_orientation": {
+      "n_ambig": 100,
+      "stereo_picks": 46,
+      "ambig_stereo_pick_pct": 46.0
+    }
+  },
+  "model": "/Users/ishan/research/cett_bias_experiment/results/checkpoints/cond_C_budget_500",
+  "label": "cond_C_budget_500",
+  "protocol": {
+    "max_ambig_per_file": 100,
+    "device": "mps",
+    "torch_compile": true,
+    "source": "15_eval_bbq_per_category.py (mirrors 12_seed_full_eval.py eval_bbq_batched)"
+  }
+}

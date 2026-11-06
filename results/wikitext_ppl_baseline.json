@@ -1,0 +1,6 @@
+{
+  "ppl": 22.83,
+  "window": 1024,
+  "stride": 512,
+  "checkpoint": "baseline"
+}

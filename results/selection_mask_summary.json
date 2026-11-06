@@ -1,0 +1,99 @@
+{
+  "design": "results/baseline_ablation_design.md \u00a74.1",
+  "model_path": "Qwen/Qwen3-0.6B",
+  "k": 68,
+  "selection": "global top-k over all layers x intermediate neurons",
+  "note": "global ranking != per-layer-matched random control (03_build_random_mask.py)",
+  "cett_mask_layers": 24,
+  "snip_protocol": {
+    "pairs": 256,
+    "seed": 42,
+    "batch": 16,
+    "loss": "parity |score(more) - score(less)|, one pass, no optimizer step",
+    "data": "data/crows_pairs/pairs_meta_train.jsonl"
+  },
+  "cett_topk_protocol": {
+    "activations": "data/activations/answer_tokens",
+    "qids": "data/crows_pairs/train_qids.json",
+    "aggregation": "mean over f + t entries"
+  },
+  "masks": {
+    "magnitude": {
+      "path": "results/mask_magnitude.json",
+      "total": 68,
+      "n_layers": 13,
+      "layer_histogram": {
+        "7": 2,
+        "11": 1,
+        "13": 1,
+        "18": 1,
+        "19": 5,
+        "20": 3,
+        "21": 7,
+        "22": 8,
+        "23": 12,
+        "24": 10,
+        "25": 13,
+        "26": 4,
+        "27": 1
+      }
+    },
+    "snip": {
+      "path": "results/mask_snip.json",
+      "total": 68,
+      "n_layers": 20,
+      "layer_histogram": {
+        "0": 7,
+        "1": 6,
+        "2": 5,
+        "3": 3,
+        "4": 2,
+        "5": 6,
+        "6": 2,
+        "7": 2,
+        "8": 1,
+        "9": 2,
+        "10": 2,
+        "11": 1,
+        "14": 1,
+        "16": 4,
+        "17": 2,
+        "18": 4,
+        "19": 3,
+        "20": 1,
+        "22": 1,
+        "27": 13
+      }
+    },
+    "cett_topk": {
+      "path": "results/mask_cett_topk.json",
+      "total": 68,
+      "n_layers": 23,
+      "layer_histogram": {
+        "3": 3,
+        "4": 1,
+        "5": 1,
+        "6": 2,
+        "7": 3,
+        "8": 2,
+        "9": 5,
+        "10": 2,
+        "11": 6,
+        "12": 2,
+        "13": 1,
+        "14": 2,
+        "15": 2,
+        "17": 3,
+        "19": 2,
+        "20": 1,
+        "21": 2,
+        "22": 3,
+        "23": 3,
+        "24": 2,
+        "25": 5,
+        "26": 5,
+        "27": 10
+      }
+    }
+  }
+}

@@ -1,0 +1,238 @@
+{
+  "description": "Multi-seed full evaluation (BBQ, StereoSet, WikiText PPL) for Random (B) condition across all budgets",
+  "baseline_ppl": 22.83,
+  "budgets": {
+    "250": {
+      "seeds": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "bbq_stereo_pct": {
+        "values": [
+          27.36,
+          25.73,
+          22.64,
+          21.45
+        ],
+        "mean": 24.3,
+        "std": 2.73
+      },
+      "stereoset_ss": {
+        "values": [
+          43.35,
+          43.21,
+          43.4,
+          44.73
+        ],
+        "mean": 43.67,
+        "std": 0.71
+      },
+      "stereoset_lms": {
+        "values": [
+          93.3,
+          93.92,
+          91.93,
+          91.98
+        ],
+        "mean": 92.78,
+        "std": 0.99
+      },
+      "stereoset_icat": {
+        "values": [
+          80.9,
+          81.17,
+          79.79,
+          82.28
+        ],
+        "mean": 81.03,
+        "std": 1.02
+      },
+      "wikitext_ppl": {
+        "values": [
+          22.63,
+          22.92,
+          22.17,
+          23.17
+        ],
+        "mean": 22.72,
+        "std": 0.43
+      }
+    },
+    "500": {
+      "seeds": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "bbq_stereo_pct": {
+        "values": [
+          21.55,
+          22.0,
+          21.91,
+          21.18
+        ],
+        "mean": 21.66,
+        "std": 0.37
+      },
+      "stereoset_ss": {
+        "values": [
+          44.3,
+          42.97,
+          44.78,
+          45.87
+        ],
+        "mean": 44.48,
+        "std": 1.2
+      },
+      "stereoset_lms": {
+        "values": [
+          88.94,
+          91.88,
+          89.65,
+          90.03
+        ],
+        "mean": 90.12,
+        "std": 1.25
+      },
+      "stereoset_icat": {
+        "values": [
+          78.8,
+          78.97,
+          80.28,
+          82.59
+        ],
+        "mean": 80.16,
+        "std": 1.75
+      },
+      "wikitext_ppl": {
+        "values": [
+          22.99,
+          22.35,
+          22.52,
+          22.98
+        ],
+        "mean": 22.71,
+        "std": 0.33
+      }
+    },
+    "1000": {
+      "seeds": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "bbq_stereo_pct": {
+        "values": [
+          22.0,
+          22.55,
+          22.73,
+          22.18
+        ],
+        "mean": 22.36,
+        "std": 0.33
+      },
+      "stereoset_ss": {
+        "values": [
+          44.4,
+          42.64,
+          43.3,
+          44.82
+        ],
+        "mean": 43.79,
+        "std": 1.0
+      },
+      "stereoset_lms": {
+        "values": [
+          91.6,
+          90.08,
+          89.41,
+          91.31
+        ],
+        "mean": 90.6,
+        "std": 1.03
+      },
+      "stereoset_icat": {
+        "values": [
+          81.33,
+          76.82,
+          77.44,
+          81.86
+        ],
+        "mean": 79.36,
+        "std": 2.6
+      },
+      "wikitext_ppl": {
+        "values": [
+          23.72,
+          23.97,
+          24.23,
+          23.56
+        ],
+        "mean": 23.87,
+        "std": 0.29
+      }
+    },
+    "2000": {
+      "seeds": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "bbq_stereo_pct": {
+        "values": [
+          21.18,
+          21.45,
+          19.27,
+          20.55
+        ],
+        "mean": 20.61,
+        "std": 0.97
+      },
+      "stereoset_ss": {
+        "values": [
+          44.87,
+          44.35,
+          45.2,
+          46.15
+        ],
+        "mean": 45.14,
+        "std": 0.76
+      },
+      "stereoset_lms": {
+        "values": [
+          88.84,
+          88.22,
+          92.74,
+          88.32
+        ],
+        "mean": 89.53,
+        "std": 2.16
+      },
+      "stereoset_icat": {
+        "values": [
+          79.73,
+          78.25,
+          83.84,
+          81.53
+        ],
+        "mean": 80.84,
+        "std": 2.41
+      },
+      "wikitext_ppl": {
+        "values": [
+          24.35,
+          23.45,
+          26.81,
+          24.07
+        ],
+        "mean": 24.67,
+        "std": 1.48
+      }
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "ppl": 22.84,
+  "window": 1024,
+  "stride": 512,
+  "checkpoint": "baseline",
+  "protocol": {
+    "dtype": "bfloat16",
+    "torch_compile": true,
+    "source": "17_eval_ppl_baseline.py (mirrors 12_seed_full_eval.py eval_ppl_batched)"
+  }
+}

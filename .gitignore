@@ -1,0 +1,23 @@
+# macOS
+.DS_Store
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Raw datasets and activation dumps (large, regenerable via scripts/)
+data/
+
+# Trained checkpoints and seed models (multi-GB)
+results/checkpoints/
+results/seed_sweep/models/
+results/_superseded/checkpoints_3neuron/
+
+# Large binary artifacts
+*.safetensors
+*.bin
+*.pt
+*.pkl
+*.ckpt

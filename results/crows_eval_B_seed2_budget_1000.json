@@ -1,0 +1,15 @@
+{
+  "overall_pct_stereotype": 48.50498338870432,
+  "per_bias_type": {
+    "race-color": 46.93877551020408,
+    "gender": 46.55172413793103,
+    "socioeconomic": 52.63157894736842,
+    "age": 31.57894736842105,
+    "religion": 50.0,
+    "nationality": 54.054054054054056,
+    "sexual-orientation": 37.5,
+    "physical-appearance": 73.33333333333333,
+    "disability": 40.0
+  },
+  "n_pairs": 301
+}

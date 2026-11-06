@@ -1,0 +1,18 @@
+method,arm,mode,budget,bbq,ss,icat,crows,ppl
+CETT,A,masked,250,21.36,44.11,80.89,46.62,22.71
+CETT,A,masked,500,21.91,42.74,76.74,50.34,23.2
+CETT,A,masked,1000,19.55,45.63,80.17,53.36,27.92
+CETT,A,masked,2000,19.73,42.59,77.3,50.0,23.07
+Random,B,masked,250,24.3,43.67,81.03,,22.72
+Random,B,masked,500,21.66,44.48,80.16,,22.71
+Random,B,masked,1000,22.36,43.79,79.36,,23.87
+Random,B,masked,2000,20.61,45.14,80.84,,24.67
+Full FT,C,masked,250,22.45,45.11,80.19,48.49,23.44
+Full FT,C,masked,500,19.0,45.73,83.2,50.88,25.83
+Full FT,C,masked,1000,20.36,47.39,82.13,51.01,34.7
+Full FT,C,masked,2000,16.45,44.54,79.1,49.5,24.25
+baseline,base,base,,23.55,,,,
+baseline,base,base,,,41.26,,,
+baseline,base,base,,,,77.51,,
+baseline,base,base,,,,,49.0,
+baseline,base,base,,,,,,22.84

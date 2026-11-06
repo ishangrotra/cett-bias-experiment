@@ -1,0 +1,9 @@
+{
+  "seed": 2,
+  "budget": 1000,
+  "bbq_stereo_pct": 22.545454545454547,
+  "stereoset_ss": 42.64,
+  "stereoset_lms": 90.08,
+  "stereoset_icat": 76.82,
+  "wikitext_ppl": 23.97
+}

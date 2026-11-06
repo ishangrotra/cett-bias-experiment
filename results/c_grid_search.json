@@ -1,0 +1,100 @@
+{
+  "criterion": "max held-out balanced accuracy; tie-break toward fewer neurons",
+  "omitted_term": "model capability under neuron suppression (paper's second term)",
+  "train_mode": "3-vs-1",
+  "eval_mode": "1-vs-1",
+  "n_train_samples": 4828,
+  "n_eval_samples": 602,
+  "grid": [
+    {
+      "C": 0.01,
+      "n_positive_neurons": 0,
+      "n_nonzero": 0,
+      "train_accuracy": 0.75,
+      "heldout_accuracy": 0.5,
+      "heldout_balanced_accuracy": 0.5,
+      "heldout_auroc": 0.5
+    },
+    {
+      "C": 0.03,
+      "n_positive_neurons": 2,
+      "n_nonzero": 5,
+      "train_accuracy": 0.7962,
+      "heldout_accuracy": 0.5781,
+      "heldout_balanced_accuracy": 0.5781,
+      "heldout_auroc": 0.6667
+    },
+    {
+      "C": 0.1,
+      "n_positive_neurons": 5,
+      "n_nonzero": 10,
+      "train_accuracy": 0.8335,
+      "heldout_accuracy": 0.6811,
+      "heldout_balanced_accuracy": 0.6811,
+      "heldout_auroc": 0.7712
+    },
+    {
+      "C": 0.3,
+      "n_positive_neurons": 12,
+      "n_nonzero": 31,
+      "train_accuracy": 0.8647,
+      "heldout_accuracy": 0.7425,
+      "heldout_balanced_accuracy": 0.7425,
+      "heldout_auroc": 0.8506
+    },
+    {
+      "C": 1.0,
+      "n_positive_neurons": 68,
+      "n_nonzero": 134,
+      "train_accuracy": 0.8929,
+      "heldout_accuracy": 0.7774,
+      "heldout_balanced_accuracy": 0.7774,
+      "heldout_auroc": 0.8702
+    },
+    {
+      "C": 3.0,
+      "n_positive_neurons": 284,
+      "n_nonzero": 560,
+      "train_accuracy": 0.9319,
+      "heldout_accuracy": 0.789,
+      "heldout_balanced_accuracy": 0.789,
+      "heldout_auroc": 0.86
+    },
+    {
+      "C": 10.0,
+      "n_positive_neurons": 616,
+      "n_nonzero": 1296,
+      "train_accuracy": 0.9751,
+      "heldout_accuracy": 0.7807,
+      "heldout_balanced_accuracy": 0.7807,
+      "heldout_auroc": 0.8457
+    },
+    {
+      "C": 30.0,
+      "n_positive_neurons": 1094,
+      "n_nonzero": 2260,
+      "train_accuracy": 0.9867,
+      "heldout_accuracy": 0.7824,
+      "heldout_balanced_accuracy": 0.7824,
+      "heldout_auroc": 0.8321
+    },
+    {
+      "C": 100.0,
+      "n_positive_neurons": 2163,
+      "n_nonzero": 4459,
+      "train_accuracy": 0.988,
+      "heldout_accuracy": 0.7691,
+      "heldout_balanced_accuracy": 0.7691,
+      "heldout_auroc": 0.8219
+    }
+  ],
+  "final_selection": {
+    "chosen_C": 1.0,
+    "n_positive_neurons": 68,
+    "rationale": "manual override of the accuracy-maximising C=3.0: held-out accuracy difference (0.7890 vs 0.7774) is within noise at n=602, while AUROC (the paper transfer metric) peaks at C=1.0 (0.8702) and declines above it; C=1.0 is 4x sparser and matches the official example value.",
+    "refit_with": "h_neurons/scripts/classifier.py --train_mode 3-vs-1 --penalty l1 --C 1.0",
+    "train_accuracy": 0.8929,
+    "train_auroc": 0.9582
+  },
+  "grid_accuracy_argmax_C": 3.0
+}

@@ -1,0 +1,7 @@
+{
+  "ambig_stereo_pick_pct": 10.363636363636363,
+  "disambig_acc": 26.90909090909091,
+  "acc_gap": -62.727272727272734,
+  "n_ambig": 550,
+  "n_disambig": 550
+}

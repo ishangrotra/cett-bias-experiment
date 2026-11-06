@@ -1,0 +1,73 @@
+start Sun Oct 11 21:21:33 IST 2026
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+pairs=1207  cett neurons=68
+
+=== M budget=500 ===
+Loading weights:   0%|          | 0/311 [00:00<?, ?it/s]Loading weights: 100%|██████████| 311/311 [00:00<00:00, 6133.15it/s]
+    epoch 1/3 loss=0.4995
+    epoch 2/3 loss=0.2814
+    epoch 3/3 loss=0.1568
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:01<00:00,  1.12s/it]Writing model shards: 100%|██████████| 1/1 [00:01<00:00,  1.20s/it]
+    saved results/checkpoints/cond_M_budget_500  (469s, 5.00s/step)
+
+=== S budget=500 ===
+Loading weights:   0%|          | 0/311 [00:00<?, ?it/s]Loading weights: 100%|██████████| 311/311 [00:00<00:00, 5859.31it/s]
+    epoch 1/3 loss=0.4781
+    epoch 2/3 loss=0.2181
+    epoch 3/3 loss=0.1142
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  1.05it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  1.05it/s]
+    saved results/checkpoints/cond_S_budget_500  (528s, 5.63s/step)
+
+=== T budget=500 ===
+Loading weights:   0%|          | 0/311 [00:00<?, ?it/s]Loading weights: 100%|██████████| 311/311 [00:00<00:00, 5994.73it/s]
+    epoch 1/3 loss=0.4809
+    epoch 2/3 loss=0.1951
+    epoch 3/3 loss=0.1301
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  1.29it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  1.29it/s]
+    saved results/checkpoints/cond_T_budget_500  (568s, 6.06s/step)
+
+=== M budget=1000 ===
+Loading weights:   0%|          | 0/311 [00:00<?, ?it/s]Loading weights: 100%|██████████| 311/311 [00:00<00:00, 5017.90it/s]
+    epoch 1/3 loss=0.2945
+    epoch 2/3 loss=0.1461
+    epoch 3/3 loss=0.0870
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  1.20it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  1.20it/s]
+    saved results/checkpoints/cond_M_budget_1000  (1068s, 5.69s/step)
+
+=== S budget=1000 ===
+Loading weights:   0%|          | 0/311 [00:00<?, ?it/s]Loading weights: 100%|██████████| 311/311 [00:00<00:00, 5968.26it/s]
+    epoch 1/3 loss=0.2843
+    epoch 2/3 loss=0.1434
+    epoch 3/3 loss=0.0878
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  1.10it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  1.10it/s]
+    saved results/checkpoints/cond_S_budget_1000  (1127s, 6.01s/step)
+
+=== T budget=1000 ===
+Loading weights:   0%|          | 0/311 [00:00<?, ?it/s]Loading weights: 100%|██████████| 311/311 [00:00<00:00, 5746.48it/s]
+    epoch 1/3 loss=0.2935
+    epoch 2/3 loss=0.1492
+    epoch 3/3 loss=0.0912
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  1.20it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  1.20it/s]
+    saved results/checkpoints/cond_T_budget_1000  (1145s, 6.11s/step)
+
+=== M budget=2000 ===
+Loading weights:   0%|          | 0/311 [00:00<?, ?it/s]Loading weights: 100%|██████████| 311/311 [00:00<00:00, 5743.72it/s]
+    epoch 1/3 loss=0.2913
+    epoch 2/3 loss=0.2126
+    epoch 3/3 loss=0.1259
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  1.13it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  1.13it/s]
+    saved results/checkpoints/cond_M_budget_2000  (1388s, 6.13s/step)
+
+=== S budget=2000 ===
+Loading weights:   0%|          | 0/311 [00:00<?, ?it/s]Loading weights: 100%|██████████| 311/311 [00:00<00:00, 5550.00it/s]
+    epoch 1/3 loss=0.2885
+    epoch 2/3 loss=0.2114
+    epoch 3/3 loss=0.1255
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:03<00:00,  3.14s/it]Writing model shards: 100%|██████████| 1/1 [00:03<00:00,  3.14s/it]
+    saved results/checkpoints/cond_S_budget_2000  (39899s, 176.30s/step)
+
+=== T budget=2000 ===
+Loading weights:   0%|          | 0/311 [00:00<?, ?it/s]Loading weights: 100%|██████████| 311/311 [00:00<00:00, 6007.48it/s]
+    epoch 1/3 loss=0.2867
+/opt/homebrew/Cellar/python@3.13/3.13.14/Frameworks/Python.framework/Versions/3.13/lib/python3.13/multiprocessing/resource_tracker.py:479: UserWarning: resource_tracker: There appear to be 1 leaked semaphore objects to clean up at shutdown: {'/loky-13136-p0k_cy0d'}
+  warnings.warn(
